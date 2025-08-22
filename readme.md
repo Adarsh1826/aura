@@ -1,5 +1,6 @@
 # 💸 Aura – The All-Knowing Salary Oracle  
 
+
 Welcome to **Aura**, the app that answers the age-old question:  
 *"If I grind X years at work, will I finally afford pizza with extra cheese?"* 🍕💰  
 
