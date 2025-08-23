@@ -20,3 +20,6 @@ Aura is your personal **salary wizard**. It doesn’t do magic… technically. I
 - 📡 API endpoint – spam it responsibly.  
 - 🐍 Python inside (and optional Node.js hype).  
 - 🤓 Trained with the power of Google Colab GPUs (aka free internet magic).  
+
+
+Link : - https://aura-3mff.onrender.com/predict?exp={}
