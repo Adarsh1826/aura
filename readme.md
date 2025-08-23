@@ -1,28 +1,22 @@
-# 💸 Aura – The All-Knowing Salary Oracle  
+# 💸 Aura – The Salary Crystal Ball 🔮  
 
+Have you ever stared at your paycheck and thought:  
 
-Welcome to **Aura**, the app that answers the age-old question:  
-*"If I grind X years at work, will I finally afford pizza with extra cheese?"* 🍕💰  
+> “Wait… I’ve suffered *this long* and I still can’t buy a golden pizza?” 🍕  
 
-Aura uses **Linear Regression** (a fancy line that goes up) to **predict your salary** based on your years of experience.  
-Basically: more years = more money (hopefully).  
+Fear not, mortal. **Aura** is here to tell your financial future.  
 
----
+Aura is your personal **salary wizard**. It doesn’t do magic… technically. It uses **Linear Regression** (aka “fancy math”) to predict how rich you *might* get if you survive another year at work.  
 
-## 🚀 Features
-- 🧙‍♂️ Magical Salary Predictions (powered by math, not tarot cards).  
-- 🔮 API endpoint so you can spam it with your dreams of higher pay.  
-- 🤓 Trained in Google Colab (because GPUs there are free, unlike my time).  
-- 🐍 Python + 🟢 Node.js = besties forever.  
+- Works for interns, managers, and slightly overworked heroes.  
+- Predicts **salary** from **years of experience**.  
+- Can probably tell if you’ll ever afford avocado toast.  
 
 ---
 
-## ⚡ How It Works
-1. Feed Aura your **years of experience**.  
-2. Aura consults its **ancient regression model**.  
-3. Aura spits out your **predicted salary** (disclaimer: don’t quit your job yet).  
+## ⚡ Features  
 
-Example:  
-
-```bash
-GET /predict?experience=5
+- 🪄 Instant Salary Predictions – no crystal ball required.  
+- 📡 API endpoint – spam it responsibly.  
+- 🐍 Python inside (and optional Node.js hype).  
+- 🤓 Trained with the power of Google Colab GPUs (aka free internet magic).  
